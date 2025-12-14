@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Insno — App Support</title>
+  <meta name="description" content="Get help, report issues, and read FAQs for Insno.">
+  <style>
+    :root{
+      --fg:#0a0a0a;--muted:#6b7280;--border:#e5e7eb;--link:#2563eb;--bg:#ffffff;
+      --card:#ffffff;--code:#f3f4f6;--radius:12px;--mw:880px
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;padding:24px;background:var(--bg);color:var(--fg);
+      font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif
+    }
+    header,main,footer{max-width:var(--mw);margin:0 auto}
+    header{margin-bottom:20px}
+    h1{font-size:28px;margin:0 0 8px}
+    h2{font-size:20px;margin:24px 0 8px}
+    p{margin:8px 0}
+    .muted{color:var(--muted)}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:12px 0}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    ul{margin:8px 0 8px 20px}
+    code{background:var(--code);padding:2px 6px;border-radius:6px}
+    footer{margin-top:32px;font-size:13px;color:var(--muted)}
+    .grid{display:grid;gap:12px}
+    @media (min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Insno — App Support</h1>
+    <p class="muted">Get help, report issues, and read FAQs for Insno.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:humblecmk@gmail.com">humblecmk@gmail.com</a></p>
+      <p class="muted">Replace this with your real support email before publishing.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>FAQ</h2>
+        <ul>
+          <li><strong>YouTube link isn’t working?</strong> Copy the share URL directly from YouTube and ensure the app is updated to the latest version.</li>
+          <li><strong>No TTS audio?</strong> Check system volume, Silent Mode, and make sure the TTS language matches the card language.</li>
+          <li><strong>Out of tokens?</strong> Watch a rewarded ad to recharge +20 tokens.</li>
+          <li><strong>Cards not shuffling?</strong> Verify Shuffle is enabled and try restarting the session.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Bug Report</h2>
+        <p>Please include:</p>
+        <ul>
+          <li>Steps to reproduce</li>
+          <li>Device model and iOS version</li>
+          <li>App version</li>
+          <li>Screenshots or screen recording (if possible)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>We collect only what is necessary to operate the app and improve user experience. We do not sell personal data. For access, correction, or deletion requests, contact us at the support email above.</p>
+    </section>
+
+    <section class="card" id="terms">
+      <h2>Terms of Use</h2>
+      <p>By using Insno, you agree to comply with applicable laws and not misuse the service. The app is provided “as is” without warranties. Features and terms may change with updates.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Insno. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
